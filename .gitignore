@@ -1,0 +1,8 @@
+# Generated output: extracted game art/data (copyrighted by the developer),
+# level renders, screenshots and save-file backups. Regenerate with the scripts.
+output/
+*.dat
+*.dat.backup
+
+__pycache__/
+*.pyc
